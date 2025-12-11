@@ -1,0 +1,5 @@
+{
+  "name": "EmoAdjust - Character Expression Tuner",
+  "description": "Upload a character design and use AI to adjust facial expressions with precise intensity control.",
+  "requestFramePermissions": []
+}
